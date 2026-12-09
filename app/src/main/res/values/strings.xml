@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Parcel Pigeon Race</string>
+    <string name="empty_prompt">Press Run Again to fetch images</string>
+    <string name="run_loading">Run Loading</string>
+    <string name="run_again">Run Again</string>
+    <string name="fetching">Fetching...</string>
+    <string name="total_time_label">Total Time:</string>
+    <string name="total_time_pending">...</string>
+</resources>
